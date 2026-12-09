@@ -14,4 +14,5 @@ Thumbs.db
 .vscode/
 
 # Arduino build artifacts
-code/matmul_kit/esp32/matmul_esp32/build/
+**/esp32/matmul_esp32/build/
+build/
