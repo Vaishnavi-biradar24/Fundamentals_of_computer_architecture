@@ -1,0 +1,14 @@
+machine,version,kind,N,reps,prep_ns,kernel_ns,ns_per_mac,est_cycles_per_mac,mem_kib,correct
+laptop,naive_ijk,simple,8,32768,0,1042,2.0348,,0.8,yes
+laptop,naive_custom,custom,8,32768,1000,916,1.7893,,0.8,yes
+laptop,naive_ijk,simple,16,4096,0,7496,1.8300,,3.0,yes
+laptop,naive_custom,custom,16,4096,2300,7759,1.8942,,3.0,yes
+laptop,naive_ijk,simple,32,512,0,80524,2.4574,,12.0,yes
+laptop,naive_custom,custom,32,512,8500,73367,2.2390,,12.0,yes
+laptop,naive_ijk,simple,64,64,0,562911,2.1473,,48.0,yes
+laptop,naive_custom,custom,64,64,27200,507534,1.9361,,48.0,yes
+laptop,naive_ijk,simple,128,8,0,4184675,1.9954,,192.0,yes
+laptop,naive_custom,custom,128,8,117600,4243950,2.0237,,192.0,yes
+laptop,naive_ijk,simple,256,1,0,24732500,1.4742,,768.0,yes
+laptop,naive_custom,custom,256,1,417100,26715300,1.5924,,768.0,yes
+# done

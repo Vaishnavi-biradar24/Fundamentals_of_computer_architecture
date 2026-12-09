@@ -1,0 +1,103 @@
+13:39:04.868 -> esp32,naive_ijk,simple,8,32768,0,41302,80.6671,19.36,0.8,yes
+13:39:15.818 -> esp32,ikj,simple,8,32768,0,34450,67.2857,16.15,0.8,yes
+13:39:21.963 -> esp32,jki,simple,8,32768,0,37575,73.3890,17.61,0.8,yes
+13:39:33.132 -> esp32,block8,simple,8,32768,0,68306,133.4102,32.02,0.8,yes
+13:39:44.347 -> esp32,block16,simple,8,32768,0,68301,133.4008,32.02,0.8,yes
+13:39:55.519 -> esp32,block32,simple,8,32768,0,68301,133.4008,32.02,0.8,yes
+13:40:06.753 -> esp32,block64,simple,8,32768,0,68301,133.4008,32.02,0.8,yes
+13:40:13.881 -> esp32,naive_custom,custom,8,32768,68000,43581,85.1185,20.43,0.8,yes
+13:40:28.654 -> esp32,storage_int8,custom,8,32768,69000,90129,176.0327,42.25,0.4,yes
+13:40:42.026 -> esp32,storage_int16,custom,8,32768,69000,81563,159.3034,38.23,0.5,yes
+13:40:54.995 -> esp32,storage_int32,custom,8,32768,67000,79422,155.1220,37.23,0.8,yes
+13:41:11.899 -> esp32,storage_float,custom,8,32768,68000,102981,201.1348,48.27,0.8,yes
+13:42:14.846 -> esp32,storage_double,custom,8,32768,85000,384365,750.7126,180.17,1.3,yes
+13:42:21.175 -> esp32,naive_ijk,simple,16,4096,0,308963,75.4304,18.10,3.0,yes
+13:42:25.998 -> esp32,ikj,simple,16,4096,0,235409,57.4730,13.79,3.0,yes
+13:42:31.488 -> esp32,jki,simple,16,4096,0,265778,64.8872,15.57,3.0,yes
+13:42:42.362 -> esp32,block8,simple,16,4096,0,532013,129.8861,31.17,3.0,yes
+13:42:52.576 -> esp32,block16,simple,16,4096,0,497695,121.5076,29.16,3.0,yes
+13:43:02.763 -> esp32,block32,simple,16,4096,0,497695,121.5076,29.16,3.0,yes
+13:43:12.946 -> esp32,block64,simple,16,4096,0,497696,121.5077,29.16,3.0,yes
+13:43:19.351 -> esp32,naive_custom,custom,16,4096,195000,313498,76.5376,18.37,3.0,yes
+13:43:33.669 -> esp32,storage_int8,custom,16,4096,198000,697939,170.3953,40.89,1.5,yes
+13:43:46.570 -> esp32,storage_int16,custom,16,4096,197000,629421,153.6673,36.88,2.0,yes
+13:43:59.084 -> esp32,storage_int32,custom,16,4096,200000,612284,149.4835,35.88,3.0,yes
+13:44:15.488 -> esp32,storage_float,custom,16,4096,201000,800752,195.4962,46.92,3.0,yes
+13:45:18.163 -> esp32,storage_double,custom,16,4096,277000,3059859,747.0360,179.29,5.0,yes
+13:45:24.350 -> esp32,naive_ijk,simple,32,512,0,2397277,73.1591,17.56,12.0,yes
+13:45:28.854 -> esp32,ikj,simple,32,512,0,1753965,53.5268,12.85,12.0,yes
+13:45:34.015 -> esp32,jki,simple,32,512,0,2013848,61.4578,14.75,12.0,yes
+13:45:44.842 -> esp32,block8,simple,32,512,0,4224209,128.9126,30.94,12.0,yes
+13:45:54.923 -> esp32,block16,simple,32,512,0,3951613,120.5937,28.94,12.0,yes
+13:46:04.734 -> esp32,block32,simple,32,512,0,3828381,116.8329,28.04,12.0,yes
+13:46:14.580 -> esp32,block64,simple,32,512,0,3828381,116.8329,28.04,12.0,yes
+13:46:20.752 -> esp32,naive_custom,custom,32,512,706000,2406352,73.4360,17.62,12.0,yes
+13:46:34.913 -> esp32,storage_int8,custom,32,512,723000,5522254,168.5258,40.45,6.0,yes
+13:46:47.650 -> esp32,storage_int16,custom,32,512,733000,4973979,151.7938,36.43,8.0,yes
+13:47:00.045 -> esp32,storage_int32,custom,32,512,721000,4836889,147.6101,35.43,12.0,yes
+13:47:16.281 -> esp32,storage_float,custom,32,512,730000,6344365,193.6147,46.47,12.0,yes
+13:48:18.598 -> esp32,storage_double,custom,32,512,1022000,24320605,742.2060,178.13,20.0,yes
+13:48:24.703 -> esp32,naive_ijk,simple,64,64,0,18901406,72.1031,17.30,48.0,yes
+13:48:29.136 -> esp32,ikj,simple,64,64,0,13574094,51.7811,12.43,48.0,yes
+13:48:34.171 -> esp32,jki,simple,64,64,0,15712781,59.9395,14.39,48.0,yes
+13:48:45.062 -> esp32,block8,simple,64,64,0,33717609,128.6225,30.87,48.0,yes
+13:48:55.230 -> esp32,block16,simple,64,64,0,31542797,120.3262,28.88,48.0,yes
+13:49:05.072 -> esp32,block32,simple,64,64,0,30558766,116.5724,27.98,48.0,yes
+13:49:14.764 -> esp32,block64,simple,64,64,0,30090609,114.7866,27.55,48.0,yes
+13:49:20.886 -> esp32,naive_custom,custom,64,64,2718000,18919297,72.1714,17.32,48.0,yes
+13:49:35.061 -> esp32,storage_int8,custom,64,64,2820000,43995406,167.8292,40.28,24.0,yes
+13:49:47.887 -> esp32,storage_int16,custom,64,64,2839000,39610062,151.1004,36.26,32.0,yes
+13:50:00.309 -> esp32,storage_int32,custom,64,64,2782000,38513516,146.9174,35.26,48.0,yes
+13:50:16.637 -> esp32,storage_float,custom,64,64,2800000,50573422,192.9223,46.30,48.0,yes
+13:51:19.232 -> esp32,storage_double,custom,64,64,3926000,194313703,741.2480,177.90,80.0,yes
+13:51:19.232 -> # naive_ijk N=128 does not fit: allocated 128.0 KiB before failing (before allocating: free heap 323 KiB, largest block 107 KiB)
+13:51:19.232 -> esp32,naive_ijk,simple,128,0,,,,,,nofit
+13:51:19.232 -> # ikj N=128 does not fit: allocated 128.0 KiB before failing (before allocating: free heap 323 KiB, largest block 107 KiB)
+13:51:19.276 -> esp32,ikj,simple,128,0,,,,,,nofit
+13:51:19.276 -> # jki N=128 does not fit: allocated 128.0 KiB before failing (before allocating: free heap 323 KiB, largest block 107 KiB)
+13:51:19.276 -> esp32,jki,simple,128,0,,,,,,nofit
+13:51:19.276 -> # block8 N=128 does not fit: allocated 128.0 KiB before failing (before allocating: free heap 323 KiB, largest block 107 KiB)
+13:51:19.276 -> esp32,block8,simple,128,0,,,,,,nofit
+13:51:19.300 -> # block16 N=128 does not fit: allocated 128.0 KiB before failing (before allocating: free heap 323 KiB, largest block 107 KiB)
+13:51:19.300 -> esp32,block16,simple,128,0,,,,,,nofit
+13:51:19.300 -> # block32 N=128 does not fit: allocated 128.0 KiB before failing (before allocating: free heap 323 KiB, largest block 107 KiB)
+13:51:19.300 -> esp32,block32,simple,128,0,,,,,,nofit
+13:51:19.338 -> # block64 N=128 does not fit: allocated 128.0 KiB before failing (before allocating: free heap 323 KiB, largest block 107 KiB)
+13:51:19.338 -> esp32,block64,simple,128,0,,,,,,nofit
+13:51:19.338 -> # naive_custom N=128 does not fit: allocated 128.0 KiB before failing (before allocating: free heap 323 KiB, largest block 107 KiB)
+13:51:19.338 -> esp32,naive_custom,custom,128,0,,,,,,nofit
+13:51:34.331 -> esp32,storage_int8,custom,128,8,11126000,351363375,167.5431,40.21,96.0,yes
+13:51:47.827 -> esp32,storage_int16,custom,128,8,11152000,316279375,150.8138,36.20,128.0,yes
+13:51:47.827 -> # storage_int32 N=128 does not fit: allocated 128.0 KiB before failing (before allocating: free heap 323 KiB, largest block 107 KiB)
+13:51:47.827 -> esp32,storage_int32,custom,128,0,,,,,,nofit
+13:51:47.860 -> # storage_float N=128 does not fit: allocated 128.0 KiB before failing (before allocating: free heap 323 KiB, largest block 107 KiB)
+13:51:47.860 -> esp32,storage_float,custom,128,0,,,,,,nofit
+13:51:47.860 -> # storage_double N=128 does not fit: allocated 64.0 KiB before failing (before allocating: free heap 323 KiB, largest block 107 KiB)
+13:51:47.860 -> esp32,storage_double,custom,128,0,,,,,,nofit
+13:51:47.894 -> # naive_ijk N=256 does not fit: allocated 0.0 KiB before failing (before allocating: free heap 323 KiB, largest block 107 KiB)
+13:51:47.894 -> esp32,naive_ijk,simple,256,0,,,,,,nofit
+13:51:47.894 -> # ikj N=256 does not fit: allocated 0.0 KiB before failing (before allocating: free heap 323 KiB, largest block 107 KiB)
+13:51:47.894 -> esp32,ikj,simple,256,0,,,,,,nofit
+13:51:47.894 -> # jki N=256 does not fit: allocated 0.0 KiB before failing (before allocating: free heap 323 KiB, largest block 107 KiB)
+13:51:47.927 -> esp32,jki,simple,256,0,,,,,,nofit
+13:51:47.927 -> # block8 N=256 does not fit: allocated 0.0 KiB before failing (before allocating: free heap 323 KiB, largest block 107 KiB)
+13:51:47.927 -> esp32,block8,simple,256,0,,,,,,nofit
+13:51:47.927 -> # block16 N=256 does not fit: allocated 0.0 KiB before failing (before allocating: free heap 323 KiB, largest block 107 KiB)
+13:51:47.927 -> esp32,block16,simple,256,0,,,,,,nofit
+13:51:47.960 -> # block32 N=256 does not fit: allocated 0.0 KiB before failing (before allocating: free heap 323 KiB, largest block 107 KiB)
+13:51:47.960 -> esp32,block32,simple,256,0,,,,,,nofit
+13:51:47.960 -> # block64 N=256 does not fit: allocated 0.0 KiB before failing (before allocating: free heap 323 KiB, largest block 107 KiB)
+13:51:47.960 -> esp32,block64,simple,256,0,,,,,,nofit
+13:51:47.960 -> # naive_custom N=256 does not fit: allocated 0.0 KiB before failing (before allocating: free heap 323 KiB, largest block 107 KiB)
+13:51:47.993 -> esp32,naive_custom,custom,256,0,,,,,,nofit
+13:51:47.993 -> # storage_int8 N=256 does not fit: allocated 128.0 KiB before failing (before allocating: free heap 323 KiB, largest block 107 KiB)
+13:51:47.993 -> esp32,storage_int8,custom,256,0,,,,,,nofit
+13:51:47.993 -> # storage_int16 N=256 does not fit: allocated 0.0 KiB before failing (before allocating: free heap 323 KiB, largest block 107 KiB)
+13:51:48.026 -> esp32,storage_int16,custom,256,0,,,,,,nofit
+13:51:48.026 -> # storage_int32 N=256 does not fit: allocated 0.0 KiB before failing (before allocating: free heap 323 KiB, largest block 107 KiB)
+13:51:48.026 -> esp32,storage_int32,custom,256,0,,,,,,nofit
+13:51:48.027 -> # storage_float N=256 does not fit: allocated 0.0 KiB before failing (before allocating: free heap 323 KiB, largest block 107 KiB)
+13:51:48.073 -> esp32,storage_float,custom,256,0,,,,,,nofit
+13:51:48.073 -> # storage_double N=256 does not fit: allocated 0.0 KiB before failing (before allocating: free heap 323 KiB, largest block 107 KiB)
+13:51:48.073 -> esp32,storage_double,custom,256,0,,,,,,nofit
+13:51:48.073 -> # done

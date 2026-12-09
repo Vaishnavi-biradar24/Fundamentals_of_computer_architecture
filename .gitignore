@@ -1,0 +1,17 @@
+# Compiled binaries and object files
+*.exe
+*.out
+*.o
+*.obj
+*.bin
+*.elf
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+
+# Arduino build artifacts
+code/matmul_kit/esp32/matmul_esp32/build/

@@ -1,0 +1,17 @@
+esp32,naive_ijk,simple,8,32768,0,41301,80.6665,19.36,0.8,yes
+esp32,naive_custom,custom,8,32768,66000,43581,85.1185,20.43,0.8,yes
+esp32,naive_ijk,simple,16,4096,0,308963,75.4304,18.10,3.0,yes
+esp32,naive_custom,custom,16,4096,196000,313499,76.5378,18.37,3.0,yes
+esp32,naive_ijk,simple,32,512,0,2397275,73.1590,17.56,12.0,yes
+esp32,naive_custom,custom,32,512,710000,2406350,73.4360,17.62,12.0,yes
+esp32,naive_ijk,simple,64,64,0,18901422,72.1032,17.30,48.0,yes
+esp32,naive_custom,custom,64,64,2717000,18919344,72.1716,17.32,48.0,yes
+# naive_ijk N=128 does not fit: allocated 128.0 KiB before failing (before allocating: free heap 323 KiB, largest block 107 KiB)
+esp32,naive_ijk,simple,128,0,,,,,,nofit
+# naive_custom N=128 does not fit: allocated 128.0 KiB before failing (before allocating: free heap 323 KiB, largest block 107 KiB)
+esp32,naive_custom,custom,128,0,,,,,,nofit
+# naive_ijk N=256 does not fit: allocated 0.0 KiB before failing (before allocating: free heap 323 KiB, largest block 107 KiB)
+esp32,naive_ijk,simple,256,0,,,,,,nofit
+# naive_custom N=256 does not fit: allocated 0.0 KiB before failing (before allocating: free heap 323 KiB, largest block 107 KiB)
+esp32,naive_custom,custom,256,0,,,,,,nofit
+# done
